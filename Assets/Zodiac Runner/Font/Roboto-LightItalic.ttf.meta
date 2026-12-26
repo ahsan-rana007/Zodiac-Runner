@@ -1,0 +1,44 @@
+fileFormatVersion: 2
+guid: eea27fbb664dae74e96a9cda73e50baa
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Roboto
+  fontNames:
+  - Roboto
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 554f4940d317be24bbaa58830de39cb6, type: 3}
+  - {fileID: 12800000, guid: aea90870c545deb4b993d84e19304c5c, type: 3}
+  - {fileID: 12800000, guid: b8df00c061478d1439554b852fdc462d, type: 3}
+  - {fileID: 12800000, guid: ed26d5439cce06446bc0551e64d50e4b, type: 3}
+  - {fileID: 12800000, guid: 7421ac0617dbbf4429021d7b838a55a2, type: 3}
+  - {fileID: 12800000, guid: 042f4786ac2da4d4995a114691ffc22d, type: 3}
+  - {fileID: 12800000, guid: eb7bfaa64b7553c4a96472383fdbb601, type: 3}
+  - {fileID: 12800000, guid: 4087edb626a86674b8f05c4e8db593a1, type: 3}
+  - {fileID: 12800000, guid: 0f9df6471457ed544a0484708f9ba346, type: 3}
+  - {fileID: 12800000, guid: 214644389ef83d64d926119c352e1aad, type: 3}
+  - {fileID: 12800000, guid: aeffa988cec213a46b84b3b967d84eba, type: 3}
+  - {fileID: 12800000, guid: bb89a869e5861204391eb82dc11bd110, type: 3}
+  - {fileID: 12800000, guid: 5b71a49a9a4dff0468bb5ec6e46a8aee, type: 3}
+  - {fileID: 12800000, guid: 11d46eba506c6724c839820bb4808087, type: 3}
+  - {fileID: 12800000, guid: 766a0d7be00f4dd4a84742fd3dda3f71, type: 3}
+  - {fileID: 12800000, guid: 39fb641c2f5a400489fd0ea700fb0ff8, type: 3}
+  - {fileID: 12800000, guid: 0ceafb5cd433c2d4898bee4285a743f3, type: 3}
+  - {fileID: 12800000, guid: 9965f5ecd671b4549bbe515bd3b1dd63, type: 3}
+  - {fileID: 12800000, guid: 7e1550ed0db1a194b98cbca022a90aa1, type: 3}
+  - {fileID: 12800000, guid: c79ff8ed3e5177e42b2ae3ad48f09c24, type: 3}
+  - {fileID: 12800000, guid: 290a6aedcfde7ca4ea1d7db0319eb83d, type: 3}
+  - {fileID: 12800000, guid: 8794c28e2f913b94687cce06be0e0f0d, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: bdae61ba957e72548bb420f3a085a38f
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Paytone One
+  fontNames:
+  - Paytone One
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 5bc44afc1332e5c40bb08f7a61be58e8, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

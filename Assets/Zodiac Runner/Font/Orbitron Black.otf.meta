@@ -1,0 +1,28 @@
+fileFormatVersion: 2
+guid: b797ce4777aa0314793bb87720d9a41b
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Orbitron
+  fontNames:
+  - Orbitron
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 1b819415cfc069848be384ccd4adeb87, type: 3}
+  - {fileID: 12800000, guid: 666577c5208c6d44488639ac1a35d683, type: 3}
+  - {fileID: 12800000, guid: 06344fa794e523b4fab90ad5956fc992, type: 3}
+  - {fileID: 12800000, guid: 331d20b7202bf8f43b4b212431766de6, type: 3}
+  - {fileID: 12800000, guid: 73ada51b14c8e1247808107ba0a45f71, type: 3}
+  - {fileID: 12800000, guid: 4edbc98d8ccb093499f539ebbb626420, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

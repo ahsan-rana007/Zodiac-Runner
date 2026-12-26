@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: c6c937742bc338b43b82e21b2f0b06dd
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Liberation Sans
+  fontNames:
+  - Liberation Sans
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 779172652f130aa4683105b865ac39f0, type: 3}
+  - {fileID: 12800000, guid: 86930ff5581652843aba735dd3f71e8a, type: 3}
+  - {fileID: 12800000, guid: 8a74419839485bd42b05ba759769f505, type: 3}
+  - {fileID: 12800000, guid: 09d2ae8ab8702004a8cf1065dc8dc55e, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
