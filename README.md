@@ -1,5 +1,7 @@
 # Zodiac Runner (Astrological Sign Runner 3D)
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Zodiac-Runner/)**
+
 A 3D hyper-casual runner with an astrological/zodiac theme, built in Unity (product name "Astrological Sign Runner 3D"). Players steer their character along spline-based tracks, collect items, pass through gates and race to the finish across a series of levels.
 
 ## Gameplay / Features
